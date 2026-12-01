@@ -1,10 +1,7 @@
 import "./globals.css";
 
-// En producción, configura NEXT_PUBLIC_SITE_URL con la URL pública del sitio.
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
-
 export const metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL("https://magdalena-navidad.vercel.app"),
   title: "Magdalena | Repostería navideña",
   description: "Realiza tu pedido",
   openGraph: {
