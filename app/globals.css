@@ -33,6 +33,8 @@ h2 { color: var(--red); margin: 0; font-family: "Libre Baskerville", serif; font
 .product-gallery { display: flex; gap: .65rem; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; aspect-ratio: 1 / .68; scrollbar-width: none; }
 .product-gallery::-webkit-scrollbar { display: none; }
 .product-gallery img { flex: 0 0 86%; width: 86%; height: 100%; min-width: 0; object-fit: cover; border-radius: .85rem; scroll-snap-align: start; }
+.product-gallery-single img { flex-basis: 100%; width: 100%; }
+.product-heading h2 { font-size: clamp(1.5rem, 6vw, 2.5rem); overflow-wrap: anywhere; }
 .gallery-next { position: absolute; right: .45rem; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border: 0; border-radius: 50%; background: var(--cream); color: var(--red); font: 400 2rem/1 sans-serif; box-shadow: 0 2px 8px #0003; cursor: pointer; }
 .gallery-next:focus-visible, .product-gallery:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
 .product-details { margin: 1.5rem auto 0; width: min(100%, 26rem); }

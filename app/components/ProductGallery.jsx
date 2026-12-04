@@ -15,7 +15,7 @@ export default function ProductGallery({ images, name }) {
 
   return (
     <div className="gallery-wrapper">
-      <div ref={galleryRef} className="product-gallery" role="region" aria-label={`Fotos de ${name}`} tabIndex={0}>
+      <div ref={galleryRef} className={`product-gallery${images.length === 1 ? " product-gallery-single" : ""}`} role="region" aria-label={`Fotos de ${name}`} tabIndex={0}>
         {images.map((image) => <img key={image.src} src={image.src} alt={image.alt} />)}
       </div>
       {images.length > 1 && <button className="gallery-next" type="button" onClick={showNext} aria-label="Ver siguiente foto">›</button>}
